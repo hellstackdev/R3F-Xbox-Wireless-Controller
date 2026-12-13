@@ -37,7 +37,7 @@
   "devDependencies": {
     "@eslint/js": "9.24.0",
     "@playwright/test": "1.65.2",
-    "@types/node": "22.14.1",
+    "@types/node": "22.20.7",
     "@types/react": "18.3.20",
     "@types/react-dom": "18.3.6",
     "@vitejs/plugin-react": "4.3.4",
